@@ -1,0 +1,50 @@
+.cell {
+  height: 120px;
+  border: 1px solid #eee;
+  padding: 6px;
+  cursor: pointer;
+  position: relative;
+}
+
+.cell.highlight {
+  background: #f3f7ff;
+}
+
+.date {
+  font-weight: bold;
+}
+
+.event {
+  margin-top: 4px;
+  padding: 2px 6px;
+  color: white;
+  font-size: 12px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.event span {
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+.modal-content input {
+  width: 100%;
+  margin-bottom: 10px;
+}

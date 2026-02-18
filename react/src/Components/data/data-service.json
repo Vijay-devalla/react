@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "image": "destination_4_1.jpg",
+        "bannerImg": "destination_4_1.jpg",
+        "title": "Baby Shower",
+        "item": "100+ Done"
+    },
+    {
+        "id": 2,
+        "image": "destination_4_2.jpg",
+        "bannerImg": "destination_4_2.jpg",
+        "title": "Cradle & Naming Ceremony",
+        "item": "100+ Done"
+    },
+    {
+        "id": 3,
+        "image": "destination_4_3.jpg",
+        "bannerImg": "destination_4_3.jpg",
+        "title": "Birthday Party",
+        "item": "600+ Done"
+    },
+    {
+        "id": 4,
+        "image": "destination_4_4.jpg",
+        "bannerImg": "destination_4_4.jpg",
+        "title": "Half-saree Function",
+        "item": "500+ Done"
+    },
+    {
+        "id": 5,
+        "image": "destination_4_5.jpg",
+        "bannerImg": "destination_4_5.jpg",
+        "title": "Dhoti Ceremony",
+        "item": "300+ Done"
+    },
+    {
+        "id": 6,
+        "image": "destination_4_6.jpg",
+        "bannerImg": "destination_4_6.jpg",
+        "title": "Engagement",
+        "item": "700+ Done"
+    },
+    {
+        "id": 7,
+        "image": "destination_4_7.jpg",
+        "bannerImg": "destination_4_7.jpg",
+        "title": "Wedding",
+        "item": "1000+ Done"
+    },
+    {
+        "id": 8,
+        "image": "destination_4_8.jpg",
+        "bannerImg": "destination_4_8.jpg",
+        "title": "Reception",
+        "item": "500+ Done"
+    },
+        {
+        "id": 9,
+        "image": "destination_4_8.jpg",
+        "bannerImg": "destination_4_8.jpg",
+        "title": "College Fest",
+        "item": "50+ Done"
+    },
+        {
+        "id": 10,
+        "image": "destination_4_8.jpg",
+        "bannerImg": "destination_4_8.jpg",
+        "title": "Govt. Events",
+        "item": "10+ Done"
+    },
+        {
+        "id": 11,
+        "image": "destination_4_8.jpg",
+        "bannerImg": "destination_4_8.jpg",
+        "title": "Corporate Events",
+        "item": "20+ Done"
+    }
+]
